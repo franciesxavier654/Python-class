@@ -1,0 +1,5 @@
+print("Python programming")
+print("janani")
+print("madhu")
+print("iswarya")
+print(10 + 6)
