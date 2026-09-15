@@ -19,10 +19,10 @@ myList = [34,56,3,67,12,7,23]
 ##        print(num)
 
 
-total = 0
-for i in myList:
-    total += i
-print(total)
+# total = 0
+# for i in myList:
+#     total += i
+# print(total)
     
 
 

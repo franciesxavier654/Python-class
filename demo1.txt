@@ -1,0 +1,2 @@
+write - it overwrites the old content... if the file doesn't exist, creates a new file
+This is a test content for appending data
